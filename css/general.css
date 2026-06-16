@@ -1,0 +1,107 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ul{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+.box{
+    display: flex;
+    align-items: center;
+}
+.primary-heading{
+    color: rgb(255, 255, 255);
+    font-size: 54px;
+    font-weight: 600px;
+    font-family: "Poppins", sans-serif;
+    line-height: 74px;
+    width: 582px;
+}
+.primary-subtitle{
+    color: rgb(255, 255, 255, .70) !important;
+    font-size: 16px;
+    font-weight: 500px;
+    font-family: "Poppins", sans-serif;
+    line-height: 28px;
+    padding-top: 24px;
+    padding-bottom: 48px;
+    width: 562px;
+}
+.secondary-heading{
+    color: #282938;
+    font-size: 48px;
+    font-weight: 500px;
+    font-family: "Poppins", sans-serif;
+}
+.secondary-subtitle{
+    color: rgba(40, 41, 56, .70);
+    font-size: 16px;
+    font-weight: 400px;
+    font-family: "Poppins", sans-serif;
+    line-height: 28px;
+    width: 405px;
+    padding: 16px 0;
+}
+.secondary-title h3{
+    box-sizing: border-box;
+    color: #282938;
+    font-size: 38px;
+    font-weight: 600;
+    font-family: "Poppins", sans-serif;
+}
+.secondary-title p{
+    color: rgba(40, 41, 56, 0.7);
+    font-size: 16px;
+    font-weight: 400;
+    font-family: "Poppins", sans-serif;
+    padding-top: 16px;
+}
+.button{
+    color: #1B1C2B;
+    font-size: 18px;
+    font-weight: 600;
+    font-family: "Poppins", sans-serif;
+    padding: 16px 56px;
+    background-color: #FCD980;
+    border-radius: 41px;
+    border: 1px solid #FCD980;
+    margin-right: 40px;
+    display: inline-block;
+    transition: 0.4s;
+}
+.button:hover{
+    color: white !important;
+    font-size: 18px;
+    font-weight: 600;
+    font-family: "Poppins", sans-serif;
+    padding: 16px 56px;
+    background-color: transparent !important;
+    border-radius: 41px;
+    border: 1px solid rgba(244, 246, 252, .2) !important;
+}
+
+.text-button a{
+    color: white !important;
+    font-size: 18px;
+    font-weight: 600;
+    font-family: "Poppins", sans-serif;
+}
+.text-button{
+    position: relative;
+}
+.text-button i{
+    position: absolute;
+    left: 120px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: white !important;
+    font-size: 16px;
+    transition: 0.4s;
+}
+.text-button:hover i{
+    left: 150px;
+}
